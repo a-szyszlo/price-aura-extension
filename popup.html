@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>PriceAura</title>
+    <style>
+        body { width: 250px; font-family: Arial; }
+        input, button { width: 100%; margin: 5px 0; }
+        #message { margin-top: 10px; }
+    </style>
+</head>
+<body>
+<div id="login-form" style="display:none;">
+    <input type="text" id="username" placeholder="Login">
+    <input type="password" id="password" placeholder="Hasło">
+    <button id="login-btn">Zaloguj</button>
+</div>
+
+<div id="add-product-form" style="display:none;">
+    <p>Zalogowany jako: <span id="user-login"></span> <button id="logout-btn">Wyloguj</button></p>
+    <p>Aktualna strona: <span id="current-url"></span></p>
+    <button id="add-product-btn">Dodaj produkt</button>
+</div>
+
+<div id="message"></div>
+
+<script src="popup.js"></script>
+</body>
+</html>
